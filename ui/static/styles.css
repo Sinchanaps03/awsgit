@@ -79,14 +79,4 @@ body {
   max-height: 350px;
 }
 
-/* === About Me Section === */
-.about-btn {
-  background-color: #5a5a5a;
-  border-color: #5a5a5a;
-  color: #f0f0f0;
-}
-
-.about-btn:hover {
-  background-color: #6a6a6a;
-  border-color: #6a6a6a;
-}
+/* About Me styles removed (section deleted from template) */

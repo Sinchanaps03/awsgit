@@ -16,14 +16,14 @@ MODEL_PATH = 'models/best.pt'  # Path to your YOLO model
 CONFIDENCE_THRESHOLD = 0.25
 
 # === CLASSES (modify for your dataset) ===
-CLASS_NAMES = ['cavity', 'normal']  # index 0 = cavity, index 1 = normal
+CLASS_NAMES = ['Bad Teeth', 'normal']  # index 0 = cavity, index 1 = normal
 
 # === Load YOLO model ===
 try:
     model = YOLO(MODEL_PATH)
-    print(f"✅ Model loaded from {MODEL_PATH}")
+    print(f" Model loaded from {MODEL_PATH}")
 except Exception as e:
-    print(f"❌ Error loading model: {e}")
+    print(f" Error loading model: {e}")
     model = None
 
 
@@ -164,5 +164,8 @@ def get_classes():
 
 if __name__ == '__main__':
     if model is None:
-        print("⚠️ Warning: Model not loaded.")
-    app.run(debug=True, host='0.0.0.0', port=5000)
+        print(" Warning: Model not loaded.")
+    # Run without the reloader and with debug disabled to avoid the
+    # double-start / connection-refused issue when Flask restarts itself.
+    # Bind to localhost explicitly for local development checks.
+    app.run(debug=False, host='127.0.0.1', port=5000, use_reloader=False)

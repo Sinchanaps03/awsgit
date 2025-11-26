@@ -15,12 +15,12 @@
       <!-- Home Section -->
       <div id="home" class="col-12">
         <div class="card p-4 mb-4">
-          <h3 class="mb-3 text-center" style="font-weight:700; color:#9966ff;">🦷 Tooth Cavity Detection Project</h3>
+          <h3 class="mb-3 text-center" style="font-weight:700; color:#9966ff;">Prediction of Dental Cavity</h3>
           <p class="lead text-center mb-4">A modern web dashboard for automatic dental cavity detection using deep learning and YOLOv12.</p>
         </div>
       </div>
 
-      <!-- Prediction Section Title -->
+      
       <div class="col-12">
         <h2 class="mb-4 text-center" style="font-weight:700; color:#9966ff;">Prediction Dashboard (RGB Images)</h2>
       </div>
@@ -34,7 +34,7 @@
              <div class="d-flex flex-column" style="height: 480px;">
                <!-- Upload Card -->
                <div class="card p-3 position-relative" style="height: 160px; margin-bottom: 16px;">
-                 <h6>📤 Upload Image</h6>
+                 <h6> Upload Image</h6>
                  <input type="file" name="image" class="form-control" accept="image/*" onchange="previewImage(event)" required>
                  <label for="confidence" class="mt-2">Confidence Threshold: <span id="conf-value">0.25</span></label>
                  <input type="range" id="confidence" min="0" max="1" step="0.01" value="0.25" class="form-range" oninput="document.getElementById('conf-value').textContent=this.value">
@@ -45,7 +45,7 @@
                  <h5>📸 Model Status</h5>
                  <div class="d-flex flex-wrap gap-2">
                    <div style="padding: 8px 16px; background-color: rgba(0, 255, 0, 0.2); border: 1px solid rgba(0, 255, 0, 0.4); border-radius: 20px; font-size: 14px;">
-                     ✅ Model Ready
+                      Model Ready
                    </div>
                  </div>
                </div>
@@ -54,13 +54,13 @@
                <div class="card p-4 d-flex flex-column justify-content-between prediction-section" style="height: 160px; position: relative;">
                  <div class="row flex-grow-1 align-items-center prediction-row">
                    <div class="col-12">
-                     <h4>📈 Prediction</h4>
+                     <h4> Prediction</h4>
                      <p>Prediction Result: <span id="prediction-result">-</span></p>
                    </div>
                  </div>
                  <div class="row flex-grow-1 align-items-center prediction-row">
                    <div class="col-12">
-                     <p>⏱️ Inference Time: <span id="inference-time">-- ms</span></p>
+                     <p> Inference Time: <span id="inference-time">-- ms</span></p>
                    </div>
                  </div>
                  <button type="button" class="btn btn-custom position-absolute bottom-0 end-0 m-3" onclick="sendPrediction()" style="font-size: 0.8rem; padding: 6px 12px;">Predict</button>
@@ -85,7 +85,7 @@
          <div class="row mt-4">
            <div class="col-12">
              <div class="card p-4" style="height: 480px;">
-               <h5 class="mb-3">🦷 Prediction Probabilities</h5>
+               <h5 class="mb-3"> Prediction Probabilities</h5>
                
                <!-- Color Legend -->
                <div class="row mb-3">
@@ -109,18 +109,7 @@
          </div>
        </div>
 
-      <!-- About Me Section -->
-      <div id="about-me" class="col-12">
-        <div class="card p-4 mb-4 text-start">
-          <h3 class="mb-3" style="font-weight:700; color:#9966ff;">About Me</h3>
-          <p class="mb-4">I'm an AI engineer with experience in computer vision, machine learning, and Python development.</p>
-          <div class="d-flex gap-3 justify-content-end">
-            <a href="https://github.com/DanialSoleimany" target="_blank" class="btn about-btn" style="min-width:120px; font-weight:500;">GitHub</a>
-            <a href="https://www.kaggle.com/dankok" target="_blank" class="btn about-btn" style="min-width:120px; font-weight:500;">Kaggle</a>
-            <a href="https://www.linkedin.com/in/danial-soleimany-30abb4220/" target="_blank" class="btn about-btn" style="min-width:120px; font-weight:500;">LinkedIn</a>
-          </div>
-        </div>
-      </div>
+     
     </div>
   </div>
 
