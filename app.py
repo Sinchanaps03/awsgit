@@ -165,7 +165,8 @@ def get_classes():
 if __name__ == '__main__':
     if model is None:
         print(" Warning: Model not loaded.")
-    # Run without the reloader and with debug disabled to avoid the
-    # double-start / connection-refused issue when Flask restarts itself.
-    # Bind to localhost explicitly for local development checks.
-    app.run(debug=False, host='127.0.0.1', port=5000, use_reloader=False)
+    # Get port from environment variable for deployment platforms
+    import os
+    port = int(os.environ.get('PORT', 5000))
+    # Bind to 0.0.0.0 for container/cloud deployment
+    app.run(debug=False, host='0.0.0.0', port=port, use_reloader=False)
